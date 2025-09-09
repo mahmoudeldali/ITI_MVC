@@ -1,0 +1,20 @@
+﻿@model ITI_MVC.ViewModels.Courses.CreateCourseVM
+
+@{
+	ViewData["Title"] = "Create Course";
+}
+
+<h2>Create Course</h2>
+
+<form asp-action="Create" method="post">
+	<partial name="_CourseFormPartial" Model="@Model" />
+
+	<button type="submit" class="btn btn-primary mt-3">Save</button>
+	<a asp-action="Index" class="btn btn-secondary mt-3">Cancel</a>
+</form>
+
+@section Scripts {
+	@{
+		<partial name="_ValidationScriptsPartial" />
+	}
+}

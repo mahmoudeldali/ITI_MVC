@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.13.35913.81
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ITI_MVC", "ITI_MVC\ITI_MVC.csproj", "{B6CF780B-86F1-8614-D515-7DD31C91F308}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ITI_MVC.BLL", "ITI_MVC.BLL\ITI_MVC.BLL.csproj", "{7000EAB6-760A-4F03-BDDA-CD44E456750C}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ITI_MVC.DAL", "ITI_MVC.DAL\ITI_MVC.DAL.csproj", "{FB555C31-438B-47D3-AAC9-65DC1CB34094}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{B6CF780B-86F1-8614-D515-7DD31C91F308}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B6CF780B-86F1-8614-D515-7DD31C91F308}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B6CF780B-86F1-8614-D515-7DD31C91F308}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B6CF780B-86F1-8614-D515-7DD31C91F308}.Release|Any CPU.Build.0 = Release|Any CPU
+		{7000EAB6-760A-4F03-BDDA-CD44E456750C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7000EAB6-760A-4F03-BDDA-CD44E456750C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7000EAB6-760A-4F03-BDDA-CD44E456750C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7000EAB6-760A-4F03-BDDA-CD44E456750C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FB555C31-438B-47D3-AAC9-65DC1CB34094}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FB555C31-438B-47D3-AAC9-65DC1CB34094}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FB555C31-438B-47D3-AAC9-65DC1CB34094}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FB555C31-438B-47D3-AAC9-65DC1CB34094}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {01C662E3-DB55-42F0-ACFF-CE05AC98A18D}
+	EndGlobalSection
+EndGlobal
